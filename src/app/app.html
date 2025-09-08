@@ -1,3 +1,28 @@
-<app-my-header></app-my-header>
-<img ngSrc="/images/dice/side_1.png" alt="dice img" height="100" width="100">
-<app-my-footer></app-my-footer>
+<main>
+  <app-my-header></app-my-header>
+  <div class="dice-container">
+    <div>
+      @if (rollData) {
+        @for (diceValue of rollData.values; track diceValue){
+          <img ngSrc="/images/dice/side_{{diceValue}}.png" alt="side_{{diceValue}}" height="100" width="100">
+        }
+      }
+    </div>
+    <div class="dice-select">
+      <label for="numOfDice">Number of dice:</label>
+      <select id="numOfDice" [(ngModel)]="numberOfDices">
+        <option>1</option>
+        <option>2</option>
+        <option>3</option>
+        <option>4</option>
+        <option>5</option>
+      </select>
+    </div>
+    <p>Total: {{rollData.total}}</p>
+    <div>
+      <button (click)="onRollDice()">Roll Dice</button>
+    </div>
+  </div>
+  <app-my-footer></app-my-footer>
+
+</main>

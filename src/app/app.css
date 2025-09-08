@@ -1,0 +1,36 @@
+main {
+  height: 90dvh;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.dice-container {
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  align-items: center;
+}
+
+button {
+  padding: 20px 50px;
+  background-color: bisque;
+  transition: all .5s ease;
+}
+
+.dice-select {
+  display: flex;
+  gap: 30px;
+  align-items: center;
+}
+
+button:hover {
+  background-color: green;
+  color: darkblue;
+  cursor: pointer;
+}
+
+select {
+  padding: 10px 15px;
+}
