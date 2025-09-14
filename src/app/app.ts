@@ -12,7 +12,7 @@ import {FormsModule} from '@angular/forms';
   styleUrl: './app.css'
 })
 export class App {
-  numberOfDices: number = 3;
+  numberOfDices: number = 5;
   rollData: RollData = this.getRollData(this.numberOfDices);
 
   private getRandomDiceValue(): number {
